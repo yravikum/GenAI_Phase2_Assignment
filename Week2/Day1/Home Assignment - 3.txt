@@ -1,0 +1,4 @@
+Home Assignment
+
+Build a Selenium-to-Playwright conversion flow from scratch.
+Also explore converting between other languages, like Selenium C# to Selenium Java.
